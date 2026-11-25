@@ -1,10 +1,18 @@
+/* General */
 body {
    background-color: #23252C;
 }
 
+p {
+   margin: 0;
+}
+
+a {
+   text-decoration: none;
+}
+
 .main-container {
    width: 317px;
-   min-height: 500px;
    background-color: #1A1B21;
    border-radius: 10px;
    color: #FFFFFF;
@@ -17,6 +25,7 @@ body {
    font-size: 0.65rem;
 }
 
+/* Info */
 .profile-img {
    width: 317px;
 }
@@ -34,26 +43,34 @@ h1 {
 }
 
 .weblink {
-   text-decoration: none;
-   padding: 9px 0 15px 0;
+   margin: 9px 0 15px 0;
    color: #FFFFFF;
-}
-
-p {
-   margin: 0;
 }
 
 .contact {
    width: 100%;
    display: flex;
-   justify-content: space-around;
+   justify-content: center;
+   gap: 17px;
+   margin-bottom: 33px;
 }
 
 .contact-button {
    min-height: 34px;
    min-width: 115px;
    font-size: 14px;
-   font-weight: 600;
+   font-weight: 400;
    background-color: #FFFFFF;
    color: #23252C;
+   border-radius: 6px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 8px;
+   cursor: pointer;
+}
+
+.linkedin {
+   background-color: #5093E2;
+   color: #FFFFFF;
 }

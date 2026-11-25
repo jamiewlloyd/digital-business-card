@@ -1,4 +1,6 @@
 import logo from '../img/profile-square.png'
+import linkedinIcon from '../img/linkedin.svg'
+import emailIcon from '../img/email.svg'
 
 export default function Info() {
    return (
@@ -8,8 +10,8 @@ export default function Info() {
          <span className="profession">Frontend Developer</span>
          <a href="www.jamielloyd.xyz" className="weblink"><p>jamielloyd.xyz</p></a>
          <section className="contact">
-            <a><div className="contact-button email"><img />Email</div></a>
-            <a><div className="contact-button linkedin"><img />LinkedIn</div></a>
+            <a href='mailto:hello@jamielloyd.xyz' target="_blank" ><div className="contact-button email"><img src={emailIcon} width="16px" />Email</div></a>
+            <a><div className="contact-button linkedin"><img src={linkedinIcon} width="16px" />LinkedIn</div></a>
          </section>
       </>
    )
