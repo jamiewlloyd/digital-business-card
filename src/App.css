@@ -52,7 +52,7 @@ h1 {
    display: flex;
    justify-content: center;
    gap: 17px;
-   margin-bottom: 33px;
+   margin-bottom: 16px;
 }
 
 .contact-button {
@@ -73,4 +73,23 @@ h1 {
 .linkedin {
    background-color: #5093E2;
    color: #FFFFFF;
+}
+
+/* About */
+.about {
+   margin: 16px auto;
+   width: 247px;
+}
+
+.about h2 {
+   margin: 5px 0;
+   font-size: 1rem;
+   font-weight: bold;
+}
+
+.about p {
+   margin: 5px 0 16px 0;
+   font-size: 0.65rem;
+   line-height: 150%;
+   font-weight: normal;
 }
