@@ -7,10 +7,10 @@ export default function Footer() {
    return (
       <>
          <section className="footer">
-            <a href="https://jamielloyd.xyz/" target="_blank"><img src={github} /></a>
-            <a href="https://jamielloyd.xyz/" target="_blank"><img src={bluesky} /></a>
-            <a href="https://jamielloyd.xyz/" target="_blank"><img src={instagram} /></a>
-            <a href="https://jamielloyd.xyz/" target="_blank"><img src={xTwitter} /></a>
+            <a href="https://jamielloyd.xyz/" target="_blank"><img src={github} alt="GitHub icon" /></a>
+            <a href="https://jamielloyd.xyz/" target="_blank"><img src={bluesky} alt="Bluesky icon" /></a>
+            <a href="https://jamielloyd.xyz/" target="_blank"><img src={instagram} alt="Instagram icon" /></a>
+            <a href="https://jamielloyd.xyz/" target="_blank"><img src={xTwitter} alt="X icon" /></a>
          </section>
       </>
    )
